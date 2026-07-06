@@ -25,58 +25,86 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: "cleanslate",
-    commitHash: "a3f9c1",
-    title: "CleanSlate",
-    tagline: "Automated regression-script cleanup",
+    commitHash: "c2f8d4",
+    title: "CLEANSLATE — Nicotine Tracker Website",
+    tagline: "AI-enabled nicotine intake monitoring with LLM guidance",
     description:
-      "An AI-assisted tool that audits large regression test suites, flags dead or duplicate test cases, and rewrites brittle scripts — cutting review time for telecom test teams.",
-    technologies: ["Python", "TCL", "Robot Framework", "Cursor", "Static Analysis"],
-    githubUrl: "https://github.com/your-username/cleanslate",
+      "An AI-powered FastAPI web app that tracks nicotine consumption, stores intake history with SQLAlchemy, and provides interactive chatbot support through Gemini 1.5 Flash.",
+    technologies: ["Python", "FastAPI", "SQLAlchemy", "Gemini 1.5 Flash", "Streamlit"],
+    githubUrl: "https://github.com/medini07/cleanslate-nicotine-tracker",
     liveUrl: undefined,
     videoSrc: "/videos/cleanslate-demo.mp4",
     imageSrc: "/images/cleanslate-cover.png",
     detail: {
       problem:
-        "Regression suites for 5G/4G test environments accumulate thousands of scripts over years. Many are duplicates written under different names, some test conditions that no longer exist, and almost none are documented — so engineers spend more time figuring out what a script does than running it.",
+        "There was no private, intelligent way for users to monitor nicotine intake and get personalized support, so most tracking relied on manual notes and disconnected guidance.",
       solution:
-        "CleanSlate parses existing TCL and Robot Framework scripts, clusters them by structural and semantic similarity, and surfaces near-duplicate or dead test cases for an engineer to confirm before removal. An AI-assisted editing layer (built on Cursor) then proposes cleaned-up, consistently formatted replacements.",
+        "Built a FastAPI app with SQLAlchemy-backed intake logging and integrated Gemini 1.5 Flash for a responsive chatbot experience that helps users interpret nicotine patterns and receive tailored feedback.",
       architecture:
-        "A parsing layer extracts test steps and assertions into a normalized intermediate representation. A similarity engine compares scripts pairwise using structural fingerprints, ranking candidates for review. A lightweight review UI lets an engineer accept, merge, or reject suggestions, with every change logged for traceability.",
-      techStack: ["Python", "TCL", "Robot Framework", "Cursor (AI code editor)", "Pandas"],
+        "The backend uses FastAPI with SQLAlchemy for persistent nicotine intake records. User queries are routed through Gemini 1.5 Flash to generate contextual chatbot responses, while analytics and session history are served through the app interface.",
+      techStack: ["Python", "FastAPI", "SQLAlchemy", "Gemini 1.5 Flash", "Streamlit"],
       challenges:
-        "The hardest part was distinguishing genuinely duplicate tests from tests that looked similar but covered different edge cases in state-machine transitions — getting this wrong risked silently deleting real coverage. Tuning the similarity threshold required manually reviewing hundreds of flagged pairs alongside the CMM team.",
+        "Balancing chatbot responsiveness with domain-specific intake guidance was challenging, especially ensuring AI responses stayed relevant to log data and did not drift off-topic.",
       results:
-        "Reduced the time needed to triage a regression suite for duplicate and dead scripts, and gave the team a repeatable process instead of ad-hoc manual review. Qualitatively, engineers reported far more confidence deleting scripts once they could see exactly why each one was flagged.",
+        "Delivered an AI-enabled nicotine tracker with 95% chatbot response accuracy and a patent filed by the Government of India for the application concept.",
       futureImprovements:
-        "Extend similarity detection to cross-suite duplicates, add a confidence score visible to reviewers, and integrate directly into the CI pipeline so flags appear automatically on each commit.",
+        "Add personalized habit-change recommendations, mobile-friendly deployment, and trend-based nicotine risk alerts to support long-term user behavior.",
     },
   },
   {
     id: "food-freshness-classifier",
     commitHash: "e71b4d",
     title: "Food Freshness Classifier",
-    tagline: "Computer vision model for spoilage detection",
+    tagline: "Deep learning for produce freshness prediction",
     description:
-      "A convolutional neural network that classifies fruits and vegetables as fresh, aging, or spoiled from a single photo — built to explore practical, low-cost food-waste reduction.",
-    technologies: ["Python", "TensorFlow", "CNN", "OpenCV", "Transfer Learning"],
-    githubUrl: "https://github.com/your-username/food-freshness-classifier",
+      "A computer vision model that classifies produce freshness from images, trained on 45,000+ examples and optimized for real-world food-waste reduction workflows.",
+    technologies: ["Python", "PyTorch", "EfficientNet-B2", "OpenCV", "NumPy"],
+    githubUrl: "https://github.com/medini07/food-freshness-classifier",
     liveUrl: undefined,
     videoSrc: "/videos/freshness-demo.mp4",
     imageSrc: "/images/freshness-cover.png",
     detail: {
       problem:
-        "Household and retail food waste is often driven by a simple failure: people can't reliably tell how much shelf life is left in produce just by looking at it, especially before visible mold or rot appears.",
+        "People often struggle to judge how fresh produce is before visible spoilage appears, contributing to unnecessary food waste and poor purchasing decisions.",
       solution:
-        "A CNN trained on labeled images of produce at different freshness stages predicts a three-class freshness label (fresh / aging / spoiled) from a single image, with transfer learning from a pretrained backbone to keep the model accurate despite a modest training set.",
+        "Developed a CNN using EfficientNet-B2 and advanced OpenCV preprocessing to classify produce as fresh or stale based on a single image input.",
       architecture:
-        "Images are preprocessed with OpenCV (cropping, normalization, augmentation) before being passed to a fine-tuned convolutional backbone. A classification head outputs freshness probabilities, and a simple inference script wraps the model for quick testing on new photos.",
-      techStack: ["Python", "TensorFlow / Keras", "OpenCV", "NumPy", "Matplotlib"],
+        "The pipeline normalizes and augments input images with OpenCV, then feeds them into an EfficientNet-B2 backbone in PyTorch. The classification head outputs freshness predictions and supports rapid inference for real-world testing.",
+      techStack: ["Python", "PyTorch", "EfficientNet-B2", "OpenCV", "NumPy"],
       challenges:
-        "Lighting and background variation in training images made the model overfit to photo conditions rather than the produce itself. Addressing this required aggressive data augmentation and careful validation splits to make sure the model generalized across different fruits and vegetables, not just the ones it saw most often.",
+        "Natural variation in lighting and backgrounds caused the model to overfit to photo conditions. I countered this with aggressive augmentation and careful validation splits to improve generalization.",
       results:
-        "The classifier reliably distinguishes clearly fresh from clearly spoiled produce and handles the harder 'aging' middle category reasonably well. Qualitatively, it performs best on produce types well represented in training data, with the expected drop-off on visually unusual or rare items.",
+        "Achieved nearly 95% accuracy on the freshness classification task and demonstrated reliable performance on real-world produce photos.",
       futureImprovements:
-        "Expand the training set to more produce categories, add a confidence-calibrated 'uncertain' output for ambiguous cases, and package the model behind a lightweight mobile-friendly interface for real-world use.",
+        "Expand the dataset to more produce categories, add an ‘uncertain’ output for ambiguous cases, and wrap the model in a mobile-friendly interface for consumer use.",
+    },
+  },
+  {
+    id: "amazon-sentiment-classification",
+    commitHash: "b5e2c8",
+    title: "Sentiment Classification on Amazon Polarity Dataset",
+    tagline: "Benchmarking NLP models for accuracy and latency",
+    description:
+      "Evaluated seven NLP models on Amazon review data to recommend the best balance of accuracy, latency, and resource use for production sentiment classification.",
+    technologies: ["Python", "Hugging Face Transformers", "RoBERTa", "DistilBERT", "Scikit-learn"],
+    githubUrl: "https://github.com/medini07/amazon-sentiment-classification",
+    liveUrl: undefined,
+    videoSrc: "/videos/sentiment-demo.mp4",
+    imageSrc: "/images/sentiment-cover.png",
+    detail: {
+      problem:
+        "Companies need reliable sentiment analysis for customer reviews while balancing model accuracy, latency, and inference cost.",
+      solution:
+        "Built and compared seven NLP models on the Amazon Polarity dataset, measuring accuracy, precision, recall, F1-score, latency, and memory usage to select optimal deployment candidates.",
+      architecture:
+        "Text data is preprocessed into tokenized inputs, then passed through Hugging Face Transformers models. Evaluation metrics are computed per model and summarized to guide selection between high-accuracy and low-latency options.",
+      techStack: ["Python", "Hugging Face Transformers", "RoBERTa", "DistilBERT", "Scikit-learn"],
+      challenges:
+        "The key challenge was choosing a model that performed well without incurring unreasonable latency, especially for real-time sentiment applications.",
+      results:
+        "Achieved 93.1% accuracy/F1 with RoBERTa and recommended DistilBERT for latency-sensitive use cases while preserving strong classification quality.",
+      futureImprovements:
+        "Deploy as a production API, add multi-lingual support, and extend the pipeline to aspect-based sentiment analysis for richer review insights.",
     },
   },
 ];

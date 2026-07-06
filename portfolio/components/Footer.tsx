@@ -1,9 +1,10 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { ExternalLink, Github, Linkedin, Mail } from "lucide-react";
 
 const SOCIALS = [
   { label: "Email", href: "mailto:medini.budhalakoti@example.com", icon: Mail },
-  { label: "LinkedIn", href: "https://linkedin.com/in/your-profile", icon: Linkedin },
-  { label: "GitHub", href: "https://github.com/your-username", icon: Github },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/medini-budhalakoti-03924a253/", icon: Linkedin },
+  { label: "GitHub", href: "https://github.com/medini07", icon: Github },
+  { label: "LeetCode", href: "https://leetcode.com/u/medinibkoti/", icon: ExternalLink },
 ];
 
 export function Footer() {

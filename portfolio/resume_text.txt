@@ -1,0 +1,61 @@
+Medini Budhalakoti
++91 9910000970 | medinibkoti.work@gmail.com | linkedin.com/in/medinibudhalakoti | github.com/medinibudhalakoti
+EDUCATION
+Manipal University Jaipur
+Jaipur,Rajasthan
+B.Tech in Computer Science with AI & ML Honors
+Aug 2022 – July 2026
+TECHNICAL SKILLS
+Programming Languages: Python, C, SQL, Java
+Python Libraries: Pandas, NumPy, Matplotlib, Scikit-learn, OpenCV, BeautifulSoup, Seaborn, Uvicorn, Selenium, NLTK, OpenAI.
+Machine Learning & Frameworks: TensorFlow, PyTorch, Keras, Hugging Face Transformers, GenAI, EfﬁcientNet, ResNet, BERT
+Libraries: NumPy, Pandas, Scikit-learn, OpenCV, NLTK, BeautifulSoup, Matplotlib
+Web Development: Flask, FastAPI, REST APIs, Streamlit
+Tools: MySQL Workbench, Google Firebase, GitHub, Docker, MongoDB, Jenkins, Git
+WORK EXPERIENCE
+Nokia (NSN Pvt Ltd.)
+August 2025 – Present
+Student Intern - Packet Core CNS
+Bengaluru, Karnataka
+• Analyzed 4G/ 5G control-plane protocol traces using Wireshark, identifying signaling failures and reducing lab issue triage
+time by 30% during feature validation.
+• Debugged and enhanced TCL/ Robot Framework test scripts to resolve execution failures, improve regression stability, and
+increase automated test reliability across feature validation cycles.
+• Evaluated CI/ CD pipeline results in Jenkins, correlating KPIs and system logs to support release readiness decisions and
+cross-functional root cause analysis
+Intel Digital Readiness Practical Training
+May 2025 – July 2025
+Practical Trainee
+Online
+• Developed and deployed an end-to-end NLP/ ML project under Intels academic program-SDLC methodology, building a
+sentiment classiﬁer and chatbot with 88–90% accuracy on a dataset of 5,000+ text samples.
+• Executed end-to-end ML pipelines across multiple NLP tasks, analyzing model performance and generalization to support
+informed model selection and deployment decisions.
+• Designed an AI-powered web application using Streamlit, including a feedback analyzer and query-based chatbot, tested by
+10+ users in academic environments.
+PROJECTS
+Sentiment Classiﬁcation on Amazon Polarity Dataset
+May 2025 – July 2025
+Natural Language Processing
+• Evaluated 7 NLP models for binary sentiment classiﬁcation on the Amazon Polarity dataset, using metrics such as accuracy,
+precision, recall, F1-score, confusion matrix, latency, and memory usage.
+• Attained 93.1% accuracy/F1 with RoBERTa; analyzed performance-latency trade-offs to recommend DistilBERT for low-latency
+and RoBERTa for accuracy-critical use cases.
+Food Freshness Classiﬁer
+January 2025 – April 2025
+Deep Learning and CNN
+• Trained a deep learning model using EfﬁcientNet-B2 to classify fresh vs. stale produce from 45,000+ images.
+• Implemented with PyTorch and advanced preprocessing for optimal performance, the model achieved almost 95% accuracy
+and was successful in real-world tasks.
+CLEANSLATE-Nicotine Tracker Website
+September 2024 – April 2025
+Full Stack and LLM
+Patented by the Govt. of India
+• Engineered an AI-enabled FastAPI web application to monitor nicotine intake. Integrated the Gemini 1.5 Flash model via API
+for a responsive chatbot experience and used SQLAlchemy for efﬁcient database handling.
+• Accomplished 95% accuracy in chatbot responses.
+CERTIFICATIONS
+•Introduction to TensorFlow for Artiﬁcial Intelligence, Machine Learning and Deep Learning (Coursera)
+•Introduction to Computer Vision and Image Processing (Coursera)
+•Introduction to Machine Learning (NPTEL)
+•CCNAv7: Enterprise Networking, Security, and Automation (Cisco)

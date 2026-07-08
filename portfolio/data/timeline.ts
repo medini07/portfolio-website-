@@ -1,44 +1,47 @@
 export type TimelineEntry = {
   hash: string;
   date: string;
-  type: "education" | "internship" | "project";
   title: string;
   description: string;
 };
 
-// Ordered newest-first, styled like a commit log — each entry is a real
-// milestone, so the chronology itself carries information.
-export const timeline: TimelineEntry[] = [
+export const experienceTimeline: TimelineEntry[] = [
   {
     hash: "f4c8a2",
     date: "2026",
-    type: "internship",
-    title: "Major Project — Nokia Networks, CMM Team",
+    title: "Student Intern — Nokia CMM Functional Test, Packet Core CNS",
     description:
-      "Interning on the Cloud Mobility Management team under Dr. Noopur Tyagi. Built AI-assisted tooling for regression script cleanup and duplicate customer-issue detection across 4G/5G test environments.",
+      "Worked within the Nokia CMM Functional Test organisation validating cloud-native packet-core subscriber mobility across 4G LTE and 5G NR. Owned TCL/Robot regression suites, containerised lab deployments, NETCONF/YANG signalling debugging, and reproducing Critical Customer Issues.",
   },
   {
+    hash: "d3e41b",
+    date: "May 2025 — July 2025",
+    title: "Practical Trainee — Intel Digital Readiness Practical Training",
+    description:
+      "Developed an end-to-end NLP/ML project under Intel’s academic SDLC program, building a sentiment classifier and chatbot with 88–90% accuracy on 5,000+ samples, and designed a Streamlit web app with a feedback analyzer and query-based chatbot.",
+  },
+];
+
+export const projectTimeline: TimelineEntry[] = [
+  {
     hash: "b19d7e",
-    date: "2025",
-    type: "project",
+    date: "Jan 2025 — Apr 2025",
     title: "Food Freshness Classifier",
     description:
-      "Trained a CNN to classify produce freshness from images, exploring transfer learning and data augmentation to generalize across a small, imbalanced dataset.",
+      "Trained a deep learning model using EfficientNet-B2 and PyTorch on 45,000+ images to classify fresh vs. stale produce with almost 95% accuracy.",
   },
   {
     hash: "9c2f0a",
-    date: "2025",
-    type: "project",
-    title: "CleanSlate",
+    date: "Sep 2024 — Apr 2025",
+    title: "CLEANSLATE — Nicotine Tracker Website",
     description:
-      "Designed a similarity engine to detect duplicate and dead regression test scripts, cutting manual review time for large TCL / Robot Framework suites.",
+      "Engineered an AI-enabled FastAPI app with Gemini 1.5 Flash and SQLAlchemy, and published a patent titled 'CLEANSLATE: HOLISTIC DIGITAL STRATEGY FOR TRACKING NICOTINE USE IN QUITTING'.",
   },
   {
-    hash: "6ad431",
-    date: "2022 — Present",
-    type: "education",
-    title: "B.Tech, Artificial Intelligence & Machine Learning",
+    hash: "e48a6c",
+    date: "May 2025 — July 2025",
+    title: "Sentiment Classification on Amazon Polarity Dataset",
     description:
-      "Manipal University Jaipur, Department of AI & ML. Coursework spanning algorithms, machine learning, and systems, alongside consistent competitive programming practice.",
+      "Evaluated seven NLP models for binary sentiment classification, achieving 93.1% accuracy/F1 with RoBERTa and recommending DistilBERT for low-latency use cases.",
   },
 ];

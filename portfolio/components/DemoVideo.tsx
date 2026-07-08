@@ -21,6 +21,11 @@ export function DemoVideo({ src, poster, className = "" }: DemoVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [hasSource, setHasSource] = useState(true);
   const [loaded, setLoaded] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -41,13 +46,13 @@ export function DemoVideo({ src, poster, className = "" }: DemoVideoProps) {
 
     observer.observe(video);
     return () => observer.disconnect();
-  }, []);
+  }, [mounted]);
 
   return (
     <div
       className={`relative overflow-hidden rounded-xl border border-ink-800 bg-ink-900 shadow-lg shadow-black/30 ${className}`}
     >
-      {hasSource ? (
+      {mounted && hasSource ? (
         <motion.video
           ref={videoRef}
           initial={{ opacity: 0 }}

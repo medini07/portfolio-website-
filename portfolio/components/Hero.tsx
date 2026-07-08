@@ -97,7 +97,7 @@ export function Hero() {
         >
           {/* Replace src with a real professional headshot. */}
           <img
-            src="/images/profile.jpg"
+            src="/images/profile.png"
             alt="Portrait of Medini Budhalakoti"
             className="h-full w-full object-cover"
             onError={(e) => {

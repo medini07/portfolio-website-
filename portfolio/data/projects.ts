@@ -27,7 +27,7 @@ export const projects: Project[] = [
     id: "cleanslate",
     commitHash: "c2f8d4",
     title: "CLEANSLATE — Nicotine Tracker Website",
-    tagline: "AI-enabled nicotine intake monitoring with LLM guidance",
+    tagline: "AI-enabled nicotine intake monitoring with LLM guidance-Patented by the Govt. of India",
     description:
       "An AI-powered FastAPI web app that tracks nicotine consumption, stores intake history with SQLAlchemy, and provides interactive chatbot support through Gemini 1.5 Flash.",
     technologies: ["Python", "FastAPI", "SQLAlchemy", "Gemini 1.5 Flash", "Streamlit"],

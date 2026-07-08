@@ -28,7 +28,7 @@ const plexMono = IBM_Plex_Mono({
 const SITE_URL = "https://medini-budhalakoti.dev";
 const SITE_NAME = "Medini Budhalakoti — AI/ML Engineer";
 const SITE_DESCRIPTION =
-  "Computer Science engineer specializing in AI & Machine Learning. Building CleanSlate and a Food Freshness Classifier, interning on Nokia's Cloud Mobility Management team.";
+  "Computer Science engineer specializing in AI & Machine Learning. Building CleanSlate and a Food Freshness Classifier, interning on Nokia's CMM Functional Test team for packet-core validation.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -83,8 +83,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${interBody.variable} ${interTight.variable} ${plexMono.variable} dark`}>
-      <body>{children}</body>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${interBody.variable} ${interTight.variable} ${plexMono.variable} dark`}
+    >
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }

@@ -52,7 +52,7 @@ export function About() {
             <p className="font-display font-medium text-ink-50">
               B.Tech in Computer Science Engineering with AI &amp; ML Honors
             </p>
-            <p className="mt-1 text-sm text-ink-400">Manipal University Jaipur · 2022 — Present</p>
+            <p className="mt-1 text-sm text-ink-400">Manipal University Jaipur · 2022 — 2026</p>
             <p className="mt-4 text-sm leading-relaxed text-ink-400">
               Department of AI &amp; ML. Coursework in algorithms, machine learning, databases,
               and systems, with consistent focus on applied projects over theory alone.
@@ -66,7 +66,7 @@ export function About() {
             <p className="font-display font-medium text-ink-50">
               Student Intern — Packet Core CNS
             </p>
-            <p className="mt-1 text-sm text-ink-400">Nokia CMM Functional Test organisation</p>
+            <p className="mt-1 text-sm text-ink-400">Nokia CMM Functional Test organisation · Aug 2025 — Jun 2026</p>
             <p className="mt-4 text-sm leading-relaxed text-ink-400">
               Worked within the team that validates the cloud-native packet-core function
               responsible for subscriber mobility across both 4G LTE and 5G NR networks.

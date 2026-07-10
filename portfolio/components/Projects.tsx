@@ -28,7 +28,7 @@ export function Projects() {
         transition={{ duration: 0.5, delay: 0.05 }}
         className="max-w-2xl font-display text-display-md font-semibold text-ink-50"
       >
-        Two projects, built end to end.
+        Three projects, built end to end.
       </motion.h2>
 
       <p className="mt-4 max-w-xl text-ink-400">

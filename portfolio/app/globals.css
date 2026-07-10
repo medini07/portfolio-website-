@@ -1,7 +1,6 @@
 @tailwind base;
 @tailwind components;
-@ta
-ilwind utilities;
+@tailwind utilities;
 
 @layer base {
   :root {

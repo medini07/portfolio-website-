@@ -32,7 +32,7 @@ export function Hero() {
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="eyebrow mb-6"
           >
-            Available for full-time roles, 2026
+            Open to full-time developer roles
           </motion.p>
 
           <motion.h1
